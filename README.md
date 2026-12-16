@@ -101,7 +101,11 @@ Note: if you regenerate code in CubeMX, keep your own code inside the `USER CODE
 
 ## Problems I ran into
 
-- **Times were 84 times too large.** The TIM2 prescaler was 0, so the counter ran at 84 MHz instead of 1 MHz. Setting the prescaler to 83 in CubeMX gave an accurate 1 MHz tick.
+- **Times were 84 times too large.**
+-<img width="956" height="540" alt="Screenshot 2026-12-14 134232" src="https://github.com/user-attachments/assets/c2e34bfc-8487-4279-8227-81b7a5af0767" />
+
+-
+-    The TIM2 prescaler was 0, so the counter ran at 84 MHz instead of 1 MHz. Setting the prescaler to 83 in CubeMX gave an accurate 1 MHz tick.
 - **Build errors and an empty main loop.** A missing closing brace caused "invalid storage class" errors, and regenerating code wiped my loop because it sat outside the `USER CODE` markers. Fixed by matching the braces and keeping all application code inside the markers.
 
 ## Limitations and next steps
