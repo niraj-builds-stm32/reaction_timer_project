@@ -3,7 +3,7 @@
 A reaction timer built on the **STM32 Nucleo-F446RE**. A red LED tells you to wait, then a green LED lights up after a random delay. Press the button as fast as you can, and the reaction time is measured by a hardware timer with **1 µs resolution** and printed to a serial terminal on your laptop.
 
 **Demo video:** <!-- TODO: paste LinkedIn / YouTube link -->
-<img width="956" height="540" alt="Screenshot 2026-12-14 140318" src="https://github.com/user-attachments/assets/64fdb5b4-3110-4d9a-a052-3d9ce2a18fdc" />
+
 
 
 ## Features
@@ -43,7 +43,7 @@ Both LED cathodes go to the board's GND.
 
 ## How it works
 
-```
+
 Press start button
    -> PC13 falling edge -> EXTI interrupt
    -> ISR saves the TIM2 count and sets press_flag
@@ -51,7 +51,7 @@ Press start button
    -> red off, green on, save the start count
    -> second press: the ISR saves the stop count
    -> main loop: reaction = stop - start, print it over UART
-```
+
 
 The firmware is a small state machine in the main loop:
 
