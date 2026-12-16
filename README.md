@@ -41,6 +41,10 @@ Both LED cathodes go to the board's GND.
 | TIM2 prescaler | 83, so the counter runs at 84 MHz / 84 = **1 MHz** (1 tick = 1 µs) |
 | TIM2 period | 4294967295 (32-bit, no overflow concern for a reaction test) |
 
+## WIRING
+<img width="720" height="1280" alt="reaction wiring" src="https://github.com/user-attachments/assets/d4b32a08-73a3-4378-b40f-d59bf6ef2fd7" />
+
+
 ## How it works
 
 
@@ -82,8 +86,7 @@ Get ready...
 Too early! Press to retry.
 
 **My results over 10 rounds:** 
-[main.c](https://github.com/user-attachments/files/36471508/main.c)
-<img width="720" height="1280" alt="reaction wiring" src="https://github.com/user-attachments/assets/fc0657fb-1951-4389-a813-5e6beda7698f" />
+
 
 
 <img width="956" height="540" alt="Screenshot 2026-12-14 140318" src="https://github.com/user-attachments/assets/6f58ce26-3220-47cc-8e65-fc0c338eb34b" />
